@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant Délicieux</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <!-- Header -->
+  <header class="bg-white shadow">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold">🍽️ Délicieux</h1>
+      <nav class="space-x-4">
+        <a href="#" class="hover:text-orange-500">Accueil</a>
+        <a href="#" class="hover:text-orange-500">Menu</a>
+        <a href="#" class="hover:text-orange-500">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Section Hero -->
+  <section class="container mx-auto text-center py-16">
+    <h2 class="text-4xl font-bold mb-4">Bienvenue chez Délicieux</h2>
+    <p class="mb-6">Des plats savoureux, frais et faits maison 🥗</p>
+    <button class="bg-orange-500 text-white px-6 py-2 rounded hover:bg-orange-600">Commander</button>
+  </section>
+
+  <!-- Section Menu avec Grid et row-span -->
+  <section class="container mx-auto grid grid-cols-3 grid-rows-2 gap-4 py-10">
+    <div class="bg-yellow-200 p-4 row-span-2 flex items-center justify-center text-xl font-semibold">Plat vedette 🍛</div>
+    <div class="bg-red-200 p-4 flex items-center justify-center">Entrée 🥖</div>
+    <div class="bg-green-200 p-4 flex items-center justify-center">Dessert 🍰</div>
+    <div class="bg-blue-200 p-4 flex items-center justify-center">Boisson 🧃</div>
+    <div class="bg-purple-200 p-4 flex items-center justify-center">Menu spécial 🥩</div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white text-center p-4 mt-10">
+    © 2025 Délicieux - Tous droits réservés.
+  </footer>
+</body>
+</html>
